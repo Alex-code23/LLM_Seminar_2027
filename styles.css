@@ -352,7 +352,7 @@ h2 {
   font-size: 0.8rem;
 }
 
-.session-meta span:first-child {
+.session-number {
   color: var(--red);
   font-weight: 750;
   letter-spacing: 0.08em;
@@ -363,6 +363,10 @@ h2 {
   margin: 0.4rem 0 1rem;
   font: 400 clamp(1.5rem, 2.8vw, 2rem) / 1.17 var(--serif);
   letter-spacing: -0.025em;
+}
+
+.session h3:last-child {
+  margin-bottom: 0;
 }
 
 .readings {
