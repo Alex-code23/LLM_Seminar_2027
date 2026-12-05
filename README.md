@@ -4,11 +4,12 @@ Site du séminaire 2027. La page publique est en anglais.
 
 ## Modifier le site
 
-- `index.html` contient le titre, la présentation et le programme. Dans la section `schedule`, remplacez « Date to be announced » pour chaque séance quand sa date est confirmée.
+- `index.html` contient le formulaire d’accès et `access.js` valide le code dans le navigateur. Les fichiers du site restent publics sur GitHub Pages.
+- `seminar.html` contient la présentation et le programme. Dans la section `schedule`, remplacez « Date to be announced » pour chaque séance quand sa date est confirmée.
 - `styles.css` contient la mise en page, la typographie et les couleurs.
 - `assets/` contient les logos officiels. [Kit numérique UW–Madison](https://brand.wisc.edu/resource/uw-institutional-logos-for-web-digital-use/) · [Ressources médias du CAI](https://cai.wisc.edu/media/)
 
-Pour un aperçu local, ouvrez `index.html` ou lancez depuis la racine du dépôt
+Pour tester le site et le formulaire en local, lancez cette commande depuis la racine du dépôt.
 
 ```sh
 python3 -m http.server 8000
