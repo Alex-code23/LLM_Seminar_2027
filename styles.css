@@ -77,11 +77,23 @@ p {
   padding-block: 0.75rem;
 }
 
-.wordmark {
-  font-family: var(--serif);
-  font-size: 1.375rem;
-  font-weight: 700;
-  text-decoration: none;
+.brand-link {
+  display: block;
+  max-width: 100%;
+}
+
+.brand-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.brand-link-cai {
+  width: 17rem;
+}
+
+.brand-link-uw {
+  width: 10rem;
 }
 
 nav {
@@ -91,7 +103,7 @@ nav {
 }
 
 nav a,
-.site-footer a {
+.site-footer a[href="#top"] {
   display: inline-block;
   padding-block: 0.4rem;
   font-size: 0.9rem;
@@ -100,7 +112,7 @@ nav a,
 }
 
 nav a:hover,
-.site-footer a:hover {
+.site-footer a[href="#top"]:hover {
   text-decoration: underline;
 }
 
@@ -228,6 +240,79 @@ h2 {
 .section p {
   max-width: 56ch;
   color: var(--muted);
+}
+
+.schedule {
+  align-items: start;
+}
+
+.sessions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.session {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 1.5rem;
+}
+
+.session:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.session:last-child {
+  padding-bottom: 0;
+}
+
+.session-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  align-items: baseline;
+  font-size: 0.8rem;
+}
+
+.session-meta span:first-child {
+  color: var(--red);
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.session h3 {
+  margin: 0.4rem 0 1rem;
+  font: 400 clamp(1.5rem, 2.8vw, 2rem) / 1.17 var(--serif);
+  letter-spacing: -0.025em;
+}
+
+.readings {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.readings li + li {
+  margin-top: 0.85rem;
+}
+
+.readings li::marker {
+  color: var(--red);
+}
+
+.readings li > a {
+  font-weight: 650;
+}
+
+.reading-year {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.readings p {
+  margin-top: 0.2rem;
+  font-size: 0.95rem;
 }
 
 .site-footer {

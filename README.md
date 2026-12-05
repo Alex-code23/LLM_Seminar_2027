@@ -4,8 +4,9 @@ Site du séminaire 2027. La page publique est en anglais.
 
 ## Modifier le site
 
-- `index.html` contient le titre, la présentation et le programme. La section `schedule` est prête à accueillir les dates, les intervenants et les liens vers les lectures.
+- `index.html` contient le titre, la présentation et le programme. Dans la section `schedule`, remplacez « Date to be announced » pour chaque séance quand sa date est confirmée.
 - `styles.css` contient la mise en page, la typographie et les couleurs.
+- `assets/` contient les logos officiels. [Kit numérique UW–Madison](https://brand.wisc.edu/resource/uw-institutional-logos-for-web-digital-use/) · [Ressources médias du CAI](https://cai.wisc.edu/media/)
 
 Pour un aperçu local, ouvrez `index.html` ou lancez depuis la racine du dépôt
 
